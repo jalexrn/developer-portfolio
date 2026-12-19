@@ -1,5 +1,11 @@
 ## 1.0.0-develop.1 (2026-12-19)
 
+* feat: configure CI (#5) ([f0d68b0](https://github.com/jalexrn/developer-portfolio/commit/f0d68b0)), closes [#5](https://github.com/jalexrn/developer-portfolio/issues/5)
+* chore: configure Biome formatter and scripts (#1) ([7223533](https://github.com/jalexrn/developer-portfolio/commit/7223533)), closes [#1](https://github.com/jalexrn/developer-portfolio/issues/1)
+* chore: initialize portfolio project ([00ba098](https://github.com/jalexrn/developer-portfolio/commit/00ba098))
+
+## 1.0.0-develop.1 (2026-12-19)
+
 * feat: configure CI (#2) ([1f549aa](https://github.com/jalexrn/developer-portfolio/commit/1f549aa)), closes [#2](https://github.com/jalexrn/developer-portfolio/issues/2)
 * chore: configure Biome formatter and scripts (#1) ([7223533](https://github.com/jalexrn/developer-portfolio/commit/7223533)), closes [#1](https://github.com/jalexrn/developer-portfolio/issues/1)
 * chore: initialize portfolio project ([00ba098](https://github.com/jalexrn/developer-portfolio/commit/00ba098))
