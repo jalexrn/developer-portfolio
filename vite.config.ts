@@ -1,11 +1,30 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
 export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
-  },
   plugins: [react()],
+
+  server: {
+    port: 3001,
+    open: true,
+    host: "localhost",
+    strictPort: true,
+  },
+
+  preview: {
+    port: 3000,
+    strictPort: true
+  },
+
+  resolve: {
+    alias: {
+      '@': import.meta.dirname + '/src',
+    },
+  },
+
+  build: {
+    outDir: 'dist',
+    sourcemap: false,
+    assetsDir: 'assets',
+  }
 })
