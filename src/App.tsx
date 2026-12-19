@@ -1,9 +1,3 @@
-import { useState } from 'react'
-
-export const App =  () => {
-  const [count, setCount] = useState(0)
-  return (
-    <h1>Get started</h1>
-  )
+export const App = () => {
+  return <h1>Get started</h1>
 }
-
