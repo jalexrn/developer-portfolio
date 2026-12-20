@@ -17,6 +17,8 @@
     "vercel:deploy": "vercel deploy --prebuilt --prod --yes"
   },
   "dependencies": {
+    "@mantine/core": "^9.9.1",
+    "@mantine/hooks": "^9.9.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
