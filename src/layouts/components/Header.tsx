@@ -34,10 +34,12 @@ export const Header = ({ opened, toggle }: HeaderProps) => {
     <Container h="100%">
       <Group h="100%" wrap="nowrap">
         <Burger opened={opened} onClick={toggle} hiddenFrom="sm" size="sm" />
+        
         <Group justify="space-between" style={{ flex: 1 }} wrap="nowrap">
           <Anchor href="#" className={classes.gradient}>
             Alex
           </Anchor>
+
           <Group gap="lg" visibleFrom="sm">
             {navLinks.map((link) => (
               <Anchor key={link.href} href={link.href} className={classes.link}>
@@ -45,6 +47,7 @@ export const Header = ({ opened, toggle }: HeaderProps) => {
               </Anchor>
             ))}
           </Group>
+
           <Group gap="xs">
             <Button component="a" href="#contacto" variant="gradient" visibleFrom="sm">
               Hablemos ↗
