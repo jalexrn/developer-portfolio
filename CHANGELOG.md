@@ -1,3 +1,10 @@
+## 1.0.0-develop.1 (2026-12-20)
+
+* feat: dev to main (#7) ([b4c5455](https://github.com/jalexrn/developer-portfolio/commit/b4c5455)), closes [#7](https://github.com/jalexrn/developer-portfolio/issues/7) [#5](https://github.com/jalexrn/developer-portfolio/issues/5) [#6](https://github.com/jalexrn/developer-portfolio/issues/6)
+* feat: refactpr jobs (#8) ([d9a083e](https://github.com/jalexrn/developer-portfolio/commit/d9a083e)), closes [#8](https://github.com/jalexrn/developer-portfolio/issues/8)
+* chore: configure Biome formatter and scripts (#1) ([7223533](https://github.com/jalexrn/developer-portfolio/commit/7223533)), closes [#1](https://github.com/jalexrn/developer-portfolio/issues/1)
+* chore: initialize portfolio project ([00ba098](https://github.com/jalexrn/developer-portfolio/commit/00ba098))
+
 ## 1.0.0-develop.2 (2026-12-20)
 
 * feat: add Mantine theme and responsive portfolio header (#6) ([bc24b31](https://github.com/jalexrn/developer-portfolio/commit/bc24b31)), closes [#6](https://github.com/jalexrn/developer-portfolio/issues/6)
