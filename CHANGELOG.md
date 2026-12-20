@@ -1,3 +1,7 @@
+## 1.0.0-develop.2 (2026-12-20)
+
+* feat: add Mantine theme and responsive portfolio header (#6) ([bc24b31](https://github.com/jalexrn/developer-portfolio/commit/bc24b31)), closes [#6](https://github.com/jalexrn/developer-portfolio/issues/6)
+
 ## 1.0.0-develop.1 (2026-12-19)
 
 * feat: configure CI (#5) ([f0d68b0](https://github.com/jalexrn/developer-portfolio/commit/f0d68b0)), closes [#5](https://github.com/jalexrn/developer-portfolio/issues/5)
