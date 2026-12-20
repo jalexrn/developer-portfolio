@@ -1,33 +1,27 @@
-
 name: CI
 
 on:
   push:
     branches:
       - main
-      - develop
+      - "develop"
       - "feat/**"
       - "fix/**"
       - "ci/**"
       - "chore/**"
       - "docs/**"
 
-  pull_request:
-    branches:
-      - main
-
 permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/develop' }}
 
 jobs:
   format:
     name: Format check
     runs-on: ubuntu-26.04
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -50,7 +44,6 @@ jobs:
   lint:
     name: ESLint
     runs-on: ubuntu-26.04
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -73,7 +66,6 @@ jobs:
   typecheck:
     name: TypeScript type check
     runs-on: ubuntu-26.04
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -96,7 +88,6 @@ jobs:
   build:
     name: Build
     runs-on: ubuntu-26.04
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v6
@@ -119,15 +110,9 @@ jobs:
   release:
     name: Semantic Release
     runs-on: ubuntu-26.04
+    needs: [format, lint, typecheck, build]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/develop'
 
-    needs:
-      - format
-      - lint
-      - typecheck
-      - build
-
-    if: github.event_name == 'push' && (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop')
-    
     permissions:
       contents: write
       issues: write
@@ -159,14 +144,11 @@ jobs:
   deploy:
     name: Deploy to Vercel
     runs-on: ubuntu-26.04
+    needs: [format, lint, typecheck, build, release]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/develop'
 
-    needs:
-      - format
-      - lint
-      - typecheck
-      - build
-
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    environment:
+     name: production
 
     env:
       VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
