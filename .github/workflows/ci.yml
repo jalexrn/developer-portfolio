@@ -15,8 +15,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: ${{ github.ref != 'refs/heads/develop' }}
+  group: ${{ github.workflow }}-${{ github.ref == 'refs/heads/main' && github.sha || github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
   format:
@@ -113,6 +113,10 @@ jobs:
     needs: [format, lint, typecheck, build]
     if: github.event_name == 'push' && github.ref == 'refs/heads/develop'
 
+    concurrency:
+      group: release
+      cancel-in-progress: false
+
     permissions:
       contents: write
       issues: write
@@ -146,6 +150,9 @@ jobs:
     runs-on: ubuntu-26.04
     needs: [format, lint, typecheck, build, release]
     if: github.event_name == 'push' && github.ref == 'refs/heads/develop'
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
 
     environment:
      name: production
