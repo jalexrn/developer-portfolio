@@ -1,3 +1,7 @@
+## 1.0.0-develop.2 (2026-12-20)
+
+* feat: test ci (#10) ([5d0ef93](https://github.com/jalexrn/developer-portfolio/commit/5d0ef93)), closes [#10](https://github.com/jalexrn/developer-portfolio/issues/10)
+
 ## 1.0.0-develop.1 (2026-12-20)
 
 * feat: code (#9) ([8f6db09](https://github.com/jalexrn/developer-portfolio/commit/8f6db09)), closes [#9](https://github.com/jalexrn/developer-portfolio/issues/9)
