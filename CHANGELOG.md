@@ -1,3 +1,7 @@
+## 1.0.0-develop.3 (2026-12-20)
+
+* fix: job (#11) ([000a64d](https://github.com/jalexrn/developer-portfolio/commit/000a64d)), closes [#11](https://github.com/jalexrn/developer-portfolio/issues/11)
+
 ## 1.0.0-develop.2 (2026-12-20)
 
 * feat: test ci (#10) ([5d0ef93](https://github.com/jalexrn/developer-portfolio/commit/5d0ef93)), closes [#10](https://github.com/jalexrn/developer-portfolio/issues/10)
