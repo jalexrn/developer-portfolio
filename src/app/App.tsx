@@ -1,10 +1,37 @@
-import { MainLayout } from '../layouts/MainLayout'
+import { Box, Container, Stack, Text, Title } from '@mantine/core'
+import { SCROLL_SPY_OFFSET } from '../constants'
+import { usePortfolio } from '../hooks'
+import { MainLayout } from '../layouts'
 
 export const App = () => {
   return (
     <MainLayout>
-      Navbar is only visible on mobile, links that are rendered in the header on desktop are hidden
-      on mobile in header and rendered in navbar instead.
+      <LandingConScrollSpy />
     </MainLayout>
+  )
+}
+
+const LandingConScrollSpy = () => {
+  const { navigation } = usePortfolio()
+  return (
+    <Box>
+      <Container size="lg" py="xl">
+        <Stack gap={60}>
+          {navigation.map((item) => (
+            <Box
+              key={item.id}
+              component="section"
+              id={item.id}
+              data-title={item.id}
+              mih="80vh"
+              style={{ scrollMarginTop: SCROLL_SPY_OFFSET }}
+            >
+              <Title order={2}>{item.label}</Title>
+              <Text mt="md">{item.label}</Text>
+            </Box>
+          ))}
+        </Stack>
+      </Container>
+    </Box>
   )
 }

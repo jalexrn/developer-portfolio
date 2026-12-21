@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "biome": "biome format .",
-    "biome:fix": "biome format --write .",
+    "biome:fix": "biome check --write .",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "typecheck": "tsc -b",

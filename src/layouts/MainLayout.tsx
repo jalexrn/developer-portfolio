@@ -1,7 +1,9 @@
 import { AppShell } from '@mantine/core'
-import { useDisclosure } from '@mantine/hooks'
+import { useDisclosure, useScrollSpy } from '@mantine/hooks'
 import type { ReactNode } from 'react'
-import { Header } from './components/Header'
+import { HEADER_HEIGHT, SCROLL_SPY_OFFSET } from '../constants'
+import { Header, Navbar } from './components'
+import classes from './MainLayout.module.css'
 
 type MainLayoutProps = {
   children: ReactNode
@@ -10,26 +12,29 @@ type MainLayoutProps = {
 export const MainLayout = ({ children }: MainLayoutProps) => {
   const [opened, { toggle }] = useDisclosure()
 
+  const spy = useScrollSpy({
+    selector: 'section[data-title]',
+    getValue: (node) => node.getAttribute('data-title') ?? '',
+    offset: SCROLL_SPY_OFFSET,
+  })
+
+  const activeId = spy.data[spy.active]?.value
+
   return (
     <AppShell
-      header={{ height: 60 }}
-      navbar={{ width: 300, breakpoint: 'sm', collapsed: { desktop: true, mobile: !opened } }}
       padding="md"
-      styles={{
-        header: {
-          background: 'var(--pf-header-bg)',
-          backdropFilter: 'blur(18px)',
-          borderBottom: '1px solid var(--pf-line)',
-        },
-      }}
+      header={{ height: HEADER_HEIGHT }}
+      navbar={{ width: 300, breakpoint: 'sm', collapsed: { desktop: true, mobile: !opened } }}
     >
-      <AppShell.Header>
-        <Header opened={opened} toggle={toggle} />
+      <AppShell.Header className={classes.header}>
+        <Header opened={opened} toggle={toggle} activeId={activeId} />
       </AppShell.Header>
 
-      <AppShell.Navbar py="md" px={4}></AppShell.Navbar>
+      <AppShell.Navbar className={classes.navbar}>
+        <Navbar activeId={activeId} />
+      </AppShell.Navbar>
 
-      <AppShell.Main>{children}</AppShell.Main>
+      <AppShell.Main className={classes.main}>{children}</AppShell.Main>
     </AppShell>
   )
 }

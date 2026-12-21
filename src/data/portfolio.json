@@ -1,0 +1,365 @@
+{
+  "profile": {
+    "name": "Your Name",
+    "role": "Full Stack Developer",
+    "headline": "I build digital experiences for the web.",
+    "description": "I build modern, fast, and responsive web applications. I combine intuitive design, clean code, and solutions that solve real-world problems.",
+    "location": "Lima, Peru",
+    "email": "your.email@example.com",
+    "availability": "Available for new projects",
+    "yearsExperience": "3+",
+    "portrait": "/images/profile.jpg",
+    "resumeUrl": "/files/resume.pdf"
+  },
+  "navigation": [
+    {
+      "id": "home",
+      "label": "Home",
+      "href": "#home"
+    },
+    {
+      "id": "about",
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "id": "services",
+      "label": "Services",
+      "href": "#services"
+    },
+    {
+      "id": "skills",
+      "label": "Skills",
+      "href": "#skills"
+    },
+    {
+      "id": "projects",
+      "label": "Projects",
+      "href": "#projects"
+    },
+    {
+      "id": "testimonials",
+      "label": "Testimonials",
+      "href": "#testimonials"
+    },
+    {
+      "id": "blog",
+      "label": "Blog",
+      "href": "#blog"
+    },
+    {
+      "id": "contact",
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "socialLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/your-username",
+      "label": "GH"
+    },
+    {
+      "name": "LinkedIn",
+      "url": "https://linkedin.com/in/your-username",
+      "label": "in"
+    }
+  ],
+  "about": {
+    "eyebrow": "Get to Know Me",
+    "title": "I'm passionate about turning ideas into digital products.",
+    "paragraphs": [
+      "I'm a web developer focused on building accessible, elegant, and user-friendly experiences.",
+      "I enjoy learning new technologies, solving complex problems, and paying attention to every detail, from the user interface to the server-side logic.",
+      "My goal is to create useful, maintainable software that is built to grow."
+    ],
+    "highlights": [
+      {
+        "value": "3+",
+        "label": "Years Learning and Building",
+        "icon": "code"
+      },
+      {
+        "value": "12+",
+        "label": "Personal and Academic Projects",
+        "icon": "projects"
+      },
+      {
+        "value": "8+",
+        "label": "Technologies Explored",
+        "icon": "tools"
+      },
+      {
+        "value": "100%",
+        "label": "Commitment to Every Delivery",
+        "icon": "sparkles"
+      }
+    ]
+  },
+  "services": [
+    {
+      "id": "frontend",
+      "icon": "code",
+      "title": "Frontend Development",
+      "description": "Responsive interfaces, reusable components, and smooth web experiences with a focus on accessibility."
+    },
+    {
+      "id": "ui-ux",
+      "icon": "palette",
+      "title": "UI/UX Design",
+      "description": "Clear and consistent designs, strong visual hierarchy, and intuitive user flows."
+    },
+    {
+      "id": "backend",
+      "icon": "server",
+      "title": "Backend Development and APIs",
+      "description": "REST APIs, validation, authentication, and service integrations."
+    },
+    {
+      "id": "responsive",
+      "icon": "devices",
+      "title": "Responsive Design",
+      "description": "Experiences optimized for desktop, tablet, and mobile devices."
+    }
+  ],
+  "skills": [
+    {
+      "name": "HTML5",
+      "category": "Frontend",
+      "level": 92,
+      "icon": "html5"
+    },
+    {
+      "name": "CSS3",
+      "category": "Frontend",
+      "level": 88,
+      "icon": "css3"
+    },
+    {
+      "name": "JavaScript",
+      "category": "Frontend",
+      "level": 82,
+      "icon": "javascript"
+    },
+    {
+      "name": "React",
+      "category": "Frontend",
+      "level": 82,
+      "icon": "react"
+    },
+    {
+      "name": "Next.js",
+      "category": "Frontend",
+      "level": 72,
+      "icon": "nextjs"
+    },
+    {
+      "name": "TypeScript",
+      "category": "Frontend",
+      "level": 72,
+      "icon": "typescript"
+    },
+    {
+      "name": "Node.js",
+      "category": "Backend",
+      "level": 76,
+      "icon": "nodejs"
+    },
+    {
+      "name": "SQL / MongoDB",
+      "category": "Databases",
+      "level": 72,
+      "icon": "database"
+    },
+    {
+      "name": "Git & GitHub",
+      "category": "Tools",
+      "level": 84,
+      "icon": "git"
+    }
+  ],
+  "projects": [
+    {
+      "id": "taskflow-dashboard",
+      "number": "01",
+      "title": "TaskFlow Dashboard",
+      "category": "Web Dashboard",
+      "description": "A productivity dashboard featuring metrics, tasks, status tracking, and an overview of team performance.",
+      "image": "/images/projects/taskflow.jpg",
+      "alt": "Analytics dashboard with productivity metrics",
+      "technologies": ["React", "TypeScript", "CSS"],
+      "liveUrl": "",
+      "repositoryUrl": "",
+      "featured": true
+    },
+    {
+      "id": "shopease-store",
+      "number": "02",
+      "title": "ShopEase Store",
+      "category": "E-commerce",
+      "description": "An e-commerce experience featuring a product catalog, product details, a shopping cart, and a checkout flow.",
+      "image": "/images/projects/shopease.jpg",
+      "alt": "Online shopping experience",
+      "technologies": ["Next.js", "REST API", "Responsive Design"],
+      "liveUrl": "",
+      "repositoryUrl": "",
+      "featured": true
+    },
+    {
+      "id": "insight-analytics",
+      "number": "03",
+      "title": "Insight Analytics",
+      "category": "Data Analytics",
+      "description": "A data dashboard with key metrics, trend visualizations, and filters for exploring results.",
+      "image": "/images/projects/insight.jpg",
+      "alt": "Digital product analytics dashboard",
+      "technologies": ["JavaScript", "Charts", "SQL"],
+      "liveUrl": "",
+      "repositoryUrl": "",
+      "featured": true
+    },
+    {
+      "id": "devconnect",
+      "number": "04",
+      "title": "DevConnect",
+      "category": "Social Application",
+      "description": "A platform concept for creating profiles, sharing resources, and connecting professionals.",
+      "image": "/images/projects/devconnect.jpg",
+      "alt": "Professionals collaborating on a digital platform",
+      "technologies": ["React", "Node.js", "MongoDB"],
+      "liveUrl": "",
+      "repositoryUrl": "",
+      "featured": false
+    },
+    {
+      "id": "project-planner",
+      "number": "05",
+      "title": "Project Planner",
+      "category": "Task Management",
+      "description": "A project organizer with boards, priorities, deadlines, and activity tracking.",
+      "image": "/images/projects/planner.jpg",
+      "alt": "Team organizing a project",
+      "technologies": ["TypeScript", "REST API", "UI/UX"],
+      "liveUrl": "",
+      "repositoryUrl": "",
+      "featured": false
+    },
+    {
+      "id": "launch-studio",
+      "number": "06",
+      "title": "Launch Studio",
+      "category": "Landing Page",
+      "description": "A landing page featuring a value proposition, services, success stories, and calls to action.",
+      "image": "/images/projects/launch.jpg",
+      "alt": "Digital product and interface design",
+      "technologies": ["HTML", "CSS", "SEO"],
+      "liveUrl": "",
+      "repositoryUrl": "",
+      "featured": false
+    }
+  ],
+  "stats": [
+    {
+      "value": "12+",
+      "label": "Projects Built"
+    },
+    {
+      "value": "8+",
+      "label": "Technologies Explored"
+    },
+    {
+      "value": "100%",
+      "label": "Commitment to Learning"
+    },
+    {
+      "value": "24/7",
+      "label": "Curiosity for Building"
+    }
+  ],
+  "process": [
+    {
+      "step": "01",
+      "title": "Discover",
+      "description": "Understand the problem, goals, audience, and priorities."
+    },
+    {
+      "step": "02",
+      "title": "Plan",
+      "description": "Define the scope, structure, user flows, and technical decisions."
+    },
+    {
+      "step": "03",
+      "title": "Build",
+      "description": "Develop in stages while reviewing design, performance, and accessibility."
+    },
+    {
+      "step": "04",
+      "title": "Improve",
+      "description": "Test, refine, and document the result to support future improvements."
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "testimonial-1",
+      "quote": "They stood out for their attention to detail, organized code, and willingness to find practical solutions.",
+      "name": "Alex M.",
+      "role": "Project Collaborator",
+      "avatar": "AM"
+    },
+    {
+      "id": "testimonial-2",
+      "quote": "They turned requirements into an interface that was easy to understand, consistent, and enjoyable across different screen sizes.",
+      "name": "Camila R.",
+      "role": "Product Designer",
+      "avatar": "CR"
+    },
+    {
+      "id": "testimonial-3",
+      "quote": "They are curious and collaborative, with a strong interest in learning and improving every delivery.",
+      "name": "Javier L.",
+      "role": "Teammate",
+      "avatar": "JL"
+    }
+  ],
+  "blogPosts": [
+    {
+      "id": "reusable-components",
+      "category": "Frontend",
+      "readingTime": "6 min",
+      "title": "How to Organize Reusable Components",
+      "excerpt": "Ideas for building consistent interfaces without overcomplicating your project structure.",
+      "image": "/images/blog/components.jpg",
+      "url": ""
+    },
+    {
+      "id": "maintainable-apis",
+      "category": "Development",
+      "readingTime": "8 min",
+      "title": "Best Practices for Maintainable APIs",
+      "excerpt": "An introduction to validation, error handling, and endpoint organization.",
+      "image": "/images/blog/apis.jpg",
+      "url": ""
+    },
+    {
+      "id": "personal-projects",
+      "category": "Learning",
+      "readingTime": "4 min",
+      "title": "What I Learned from Building Personal Projects",
+      "excerpt": "How working on complete projects helps connect concepts and identify knowledge gaps.",
+      "image": "/images/blog/learning.jpg",
+      "url": ""
+    }
+  ],
+  "contact": {
+    "title": "Have an idea in mind? Let's build it.",
+    "description": "Tell me what you want to create, improve, or explore. I'm open to discussing projects, collaborations, and new opportunities.",
+    "email": "your.email@example.com",
+    "location": "Lima, Peru",
+    "availability": "Open to opportunities",
+    "formEndpoint": ""
+  },
+  "footer": {
+    "copyright": "© 2026 Your Name. All rights reserved.",
+    "note": "Made with care and coffee."
+  }
+}
