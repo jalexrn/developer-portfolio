@@ -1,3 +1,7 @@
+## 1.2.0 (2026-12-21)
+
+* feat: add hero component (#14) ([9f0ea89](https://github.com/jalexrn/developer-portfolio/commit/9f0ea89)), closes [#14](https://github.com/jalexrn/developer-portfolio/issues/14)
+
 ## 1.1.0 (2026-12-21)
 
 * feat: enhance header navigation (#13) ([1cf8312](https://github.com/jalexrn/developer-portfolio/commit/1cf8312)), closes [#13](https://github.com/jalexrn/developer-portfolio/issues/13)
