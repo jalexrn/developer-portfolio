@@ -1,3 +1,7 @@
+## 1.1.0 (2026-12-21)
+
+* feat: enhance header navigation (#13) ([1cf8312](https://github.com/jalexrn/developer-portfolio/commit/1cf8312)), closes [#13](https://github.com/jalexrn/developer-portfolio/issues/13)
+
 ## 1.0.0 (2026-12-20)
 
 * fix(ci): improve workflow execution (#12) ([e2dbc82](https://github.com/jalexrn/developer-portfolio/commit/e2dbc82)), closes [#12](https://github.com/jalexrn/developer-portfolio/issues/12)
