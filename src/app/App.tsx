@@ -1,11 +1,13 @@
 import { Box, Container, Stack, Text, Title } from '@mantine/core'
 import { SCROLL_SPY_OFFSET } from '../constants'
+import { Hero } from '../feature'
 import { usePortfolio } from '../hooks'
 import { MainLayout } from '../layouts'
 
 export const App = () => {
   return (
     <MainLayout>
+      <Hero />
       <LandingConScrollSpy />
     </MainLayout>
   )
