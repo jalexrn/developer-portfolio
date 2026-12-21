@@ -8,24 +8,19 @@ import {
   useComputedColorScheme,
   useMantineColorScheme,
 } from '@mantine/core'
+import { useNavIndicator, usePortfolio } from '../../../hooks'
 import classes from './Header.module.css'
 
-const navLinks = [
-  { label: 'About', href: '#about' },
-  { label: 'Skills', href: '#skills' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Experience', href: '#experience' },
-  { label: 'Contact', href: '#contact' },
-]
-
 type HeaderProps = {
+  activeId?: string
   opened: boolean
   toggle: () => void
 }
 
-export const Header = ({ opened, toggle }: HeaderProps) => {
+export const Header = ({ opened, toggle, activeId }: HeaderProps) => {
+  const { navigation } = usePortfolio()
+  const { getLinkProps, indicatorProps } = useNavIndicator(navigation, activeId)
   const { setColorScheme } = useMantineColorScheme()
-
   const computed = useComputedColorScheme('light', {
     getInitialValueInEffect: true,
   })
@@ -40,21 +35,28 @@ export const Header = ({ opened, toggle }: HeaderProps) => {
             Alex
           </Anchor>
 
-          <Group gap="lg" visibleFrom="sm">
-            {navLinks.map((link) => (
-              <Anchor key={link.href} href={link.href} className={classes.link}>
-                {link.label}
+          <Group gap="md" visibleFrom="sm">
+            <span className={classes.indicator} {...indicatorProps} />
+            {navigation.map((item) => (
+              <Anchor
+                key={item.id}
+                href={item.href}
+                className={classes.link}
+                {...getLinkProps(item.id)}
+              >
+                {item.label}
               </Anchor>
             ))}
           </Group>
 
           <Group gap="xs">
-            <Button component="a" href="#contacto" variant="gradient" visibleFrom="sm">
+            <Button component="a" href="#contacto" variant="gradient" visibleFrom="sm" h={50}>
               Hablemos ↗
             </Button>
+
             <ActionIcon
-              variant="default"
               size="lg"
+              variant="default"
               aria-label="Cambiar tema"
               onClick={() => setColorScheme(computed === 'dark' ? 'light' : 'dark')}
             >

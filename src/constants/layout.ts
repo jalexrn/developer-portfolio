@@ -1,0 +1,2 @@
+export const HEADER_HEIGHT = 80
+export const SCROLL_SPY_OFFSET = HEADER_HEIGHT + 10

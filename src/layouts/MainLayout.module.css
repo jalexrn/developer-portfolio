@@ -1,0 +1,10 @@
+.header {
+  background-color: var(--pf-header-bg);
+  backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--pf-header-bg);
+}
+
+.navbar {
+  background-color: var(--pf-bg);
+  border-right: 1px solid var(--pf-bg);
+}

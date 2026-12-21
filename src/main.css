@@ -1,0 +1,7 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--pf-glow), var(--pf-bg);
+}

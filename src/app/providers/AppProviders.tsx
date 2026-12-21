@@ -1,7 +1,7 @@
 import '@mantine/core/styles.layer.css'
 import { MantineProvider } from '@mantine/core'
 import { type ReactNode } from 'react'
-import { cssVariablesResolver, theme } from '../../theme/theme'
+import { cssVariablesResolver, theme } from '../../theme'
 
 type AppProvidersProps = {
   children: ReactNode
