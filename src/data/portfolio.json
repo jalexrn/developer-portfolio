@@ -15,42 +15,50 @@
     {
       "id": "home",
       "label": "Home",
-      "href": "#home"
+      "href": "#home",
+      "icon": "home"
     },
     {
       "id": "about",
       "label": "About",
-      "href": "#about"
+      "href": "#about",
+      "icon": "user"
     },
     {
       "id": "services",
       "label": "Services",
-      "href": "#services"
+      "href": "#services",
+      "icon": "briefcase-business"
     },
     {
       "id": "skills",
       "label": "Skills",
-      "href": "#skills"
+      "href": "#skills",
+      "icon": "code"
     },
     {
       "id": "projects",
       "label": "Projects",
-      "href": "#projects"
+      "href": "#projects",
+      "icon": "layers"
     },
     {
       "id": "testimonials",
       "label": "Testimonials",
-      "href": "#testimonials"
+      "href": "#testimonials",
+      "icon": "message-circle"
     },
     {
       "id": "blog",
       "label": "Blog",
-      "href": "#blog"
+      "href": "#blog",
+      "icon": "book-open-text"
     },
     {
       "id": "contact",
       "label": "Contact",
-      "href": "#contact"
+      "href": "#contact",
+      "icon": "mail"
     }
   ],
   "socialLinks": [

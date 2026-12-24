@@ -7,4 +7,7 @@
 .navbar {
   background-color: var(--pf-header-bg);
   border-right: 1px solid var(--pf-line);
+  transition:
+    transform 250ms ease,
+    opacity 250ms ease;
 }

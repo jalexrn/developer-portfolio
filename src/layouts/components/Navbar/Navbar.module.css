@@ -1,0 +1,14 @@
+.navLink {
+  border-radius: 10px;
+  color: var(--pf-text);
+  font-weight: 600;
+}
+
+.navLink[data-active] {
+  background: var(--pf-active-bg);
+  color: var(--pf-active-color);
+}
+
+.navLink[data-active]:hover {
+  background: var(--pf-active-hover);
+}

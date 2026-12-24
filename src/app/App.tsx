@@ -26,7 +26,7 @@ const LandingConScrollSpy = () => {
               id={item.id}
               data-title={item.id}
               mih="80vh"
-              style={{ scrollMarginTop: SCROLL_SPY_OFFSET }}
+              style={{ scrollMarginTop: SCROLL_SPY_OFFSET.desktop }}
             >
               <Title order={2}>{item.label}</Title>
               <Text mt="md">{item.label}</Text>
