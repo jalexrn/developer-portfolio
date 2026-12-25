@@ -1,3 +1,7 @@
+## 1.5.0 (2026-12-25)
+
+* feat: implement services section (#17) ([91ce4de](https://github.com/jalexrn/developer-portfolio/commit/91ce4de)), closes [#17](https://github.com/jalexrn/developer-portfolio/issues/17)
+
 ## 1.4.0 (2026-12-25)
 
 * feat: implement about section (#16) ([7325176](https://github.com/jalexrn/developer-portfolio/commit/7325176)), closes [#16](https://github.com/jalexrn/developer-portfolio/issues/16)
