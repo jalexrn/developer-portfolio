@@ -1,6 +1,6 @@
 import type { CSSProperties } from 'react'
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
-import type { NavigationItem } from '../app/types'
+import type { NavigationItem } from '../types'
 
 const TRACK_DURATION = 400
 

@@ -156,7 +156,11 @@ export const theme = createTheme({
           borderColor: 'var(--pf-input-border)',
           color: 'var(--pf-text)',
         },
-        label: { fontSize: rem(13), color: 'var(--pf-label)', marginBottom: rem(6) },
+        label: {
+          fontSize: rem(13),
+          color: 'var(--pf-label)',
+          marginBottom: rem(6),
+        },
       },
     },
 
@@ -167,7 +171,11 @@ export const theme = createTheme({
           backgroundColor: 'var(--pf-input-bg)',
           borderColor: 'var(--pf-input-border)',
         },
-        label: { fontSize: rem(13), color: 'var(--pf-label)', marginBottom: rem(6) },
+        label: {
+          fontSize: rem(13),
+          color: 'var(--pf-label)',
+          marginBottom: rem(6),
+        },
       },
     },
 
@@ -179,7 +187,11 @@ export const theme = createTheme({
           borderColor: 'var(--pf-input-border)',
           color: 'var(--pf-text)',
         },
-        label: { fontSize: rem(13), color: 'var(--pf-label)', marginBottom: rem(6) },
+        label: {
+          fontSize: rem(13),
+          color: 'var(--pf-label)',
+          marginBottom: rem(6),
+        },
       },
     },
 
@@ -217,7 +229,11 @@ export const theme = createTheme({
     },
 
     Modal: {
-      defaultProps: { radius: 'xl', centered: true, overlayProps: { blur: 6, opacity: 0.55 } },
+      defaultProps: {
+        radius: 'xl',
+        centered: true,
+        overlayProps: { blur: 6, opacity: 0.55 },
+      },
     },
 
     Drawer: {
@@ -234,6 +250,9 @@ export const theme = createTheme({
 
     Burger: {
       defaultProps: { size: 'sm' },
+    },
+    NavLink: {
+      defaultProps: { variant: 'filled' },
     },
   },
 })
@@ -269,6 +288,9 @@ export const cssVariablesResolver: CSSVariablesResolver = (t) => ({
     '--pf-glow': 'radial-gradient(circle at 75% 5%, rgba(118,100,255,.16), transparent 30%)',
     '--pf-text-gradient': t.other.textGradientLight,
     '--pf-shadow': '0 18px 50px rgba(60, 50, 140, 0.1)',
+    '--pf-active-bg': 'rgba(118, 100, 255, 0.12)',
+    '--pf-active-hover': 'rgba(118, 100, 255, 0.18)',
+    '--pf-active-color': '#5642c7',
   },
 
   dark: {
@@ -296,5 +318,8 @@ export const cssVariablesResolver: CSSVariablesResolver = (t) => ({
     '--pf-glow': 'radial-gradient(circle at 75% 5%, rgba(92,65,218,.14), transparent 28%)',
     '--pf-text-gradient': t.other.textGradient,
     '--pf-shadow': '0 18px 50px rgba(0, 0, 0, 0.1)',
+    '--pf-active-bg': 'rgba(118, 100, 255, 0.18)',
+    '--pf-active-hover': 'rgba(118, 100, 255, 0.26)',
+    '--pf-active-color': '#c4b8ff',
   },
 })
