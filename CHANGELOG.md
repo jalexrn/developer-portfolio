@@ -1,3 +1,7 @@
+## 1.3.0 (2026-12-25)
+
+* feat(ui): improve responsive sidebar and theme transition (#15) ([ceee6be](https://github.com/jalexrn/developer-portfolio/commit/ceee6be)), closes [#15](https://github.com/jalexrn/developer-portfolio/issues/15)
+
 ## 1.2.0 (2026-12-21)
 
 * feat: add hero component (#14) ([9f0ea89](https://github.com/jalexrn/developer-portfolio/commit/9f0ea89)), closes [#14](https://github.com/jalexrn/developer-portfolio/issues/14)
