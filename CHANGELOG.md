@@ -1,3 +1,7 @@
+## 1.4.0 (2026-12-25)
+
+* feat: implement about section (#16) ([7325176](https://github.com/jalexrn/developer-portfolio/commit/7325176)), closes [#16](https://github.com/jalexrn/developer-portfolio/issues/16)
+
 ## 1.3.0 (2026-12-25)
 
 * feat(ui): improve responsive sidebar and theme transition (#15) ([ceee6be](https://github.com/jalexrn/developer-portfolio/commit/ceee6be)), closes [#15](https://github.com/jalexrn/developer-portfolio/issues/15)
