@@ -97,6 +97,14 @@ export const theme = createTheme({
     xl: '90em',
   },
 
+  fontSizes: {
+    md: rem(16),
+  },
+
+  lineHeights: {
+    md: '1.6',
+  },
+
   defaultGradient: { from: '#5b62f6', to: '#8c59ff', deg: 110 },
 
   other: {
@@ -251,6 +259,7 @@ export const theme = createTheme({
     Burger: {
       defaultProps: { size: 'sm' },
     },
+
     NavLink: {
       defaultProps: { variant: 'filled' },
     },

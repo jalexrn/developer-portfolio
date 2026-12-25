@@ -17,13 +17,16 @@
 }
 
 .title {
-  font-size: clamp(1.8rem, 3vw, 2.65rem);
+  font-size: 28px;
   line-height: 1.2;
+  font-weight: 800;
   letter-spacing: -0.045em;
+  background: var(--pf-text-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
 }
 
 .paragraph {
-  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
-  line-height: 1.8;
   color: var(--pf-muted);
 }

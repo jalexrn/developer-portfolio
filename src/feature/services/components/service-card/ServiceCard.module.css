@@ -1,0 +1,21 @@
+.title {
+  font-size: 17px;
+  color: var(--pf-text);
+}
+
+.description {
+  color: var(--pf-muted);
+}
+
+.icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: var(--pf-accent-2);
+  background-color: var(--pf-active-bg);
+  border: 1px;
+  border-color: var(--pf-line);
+}

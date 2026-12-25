@@ -50,6 +50,13 @@ export interface Service {
   description: string
 }
 
+export interface ServicesContent {
+  eyebrow: string
+  title: string
+  description: string
+  items: Service[]
+}
+
 export interface Skill {
   name: string
   category: string
@@ -119,7 +126,7 @@ export interface Portfolio {
   navigation: NavigationItem[]
   socialLinks: SocialLink[]
   about: About
-  services: Service[]
+  services: ServicesContent
   skills: Skill[]
   projects: Project[]
   stats: Stat[]
