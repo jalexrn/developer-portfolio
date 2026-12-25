@@ -1,0 +1,16 @@
+.highlightIcon {
+  color: var(--mantine-color-violet-4);
+}
+
+.highlightValue {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.highlightLabel {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--pf-muted);
+}

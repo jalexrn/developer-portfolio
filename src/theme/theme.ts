@@ -29,7 +29,7 @@ const sky: MantineColorsTuple = [
 const dark: MantineColorsTuple = [
   '#f5f7ff',
   '#c3c9df',
-  '#a6aec8',
+  '#b6bed5',
   '#858eac',
   '#596080',
   '#252c44',
@@ -296,7 +296,7 @@ export const cssVariablesResolver: CSSVariablesResolver = (t) => ({
   dark: {
     '--mantine-color-body': '#070a16',
     '--mantine-color-text': '#f5f7ff',
-    '--mantine-color-dimmed': '#a6aec8',
+    '--mantine-color-dimmed': '#b6bed5',
     '--mantine-color-default-border': 'rgba(157, 169, 255, 0.16)',
     '--mantine-color-default-hover': 'rgba(255, 255, 255, 0.05)',
 
@@ -305,7 +305,7 @@ export const cssVariablesResolver: CSSVariablesResolver = (t) => ({
     '--pf-panel-2': '#11182d',
     '--pf-line': 'rgba(157, 169, 255, 0.16)',
     '--pf-text': '#f5f7ff',
-    '--pf-muted': '#a6aec8',
+    '--pf-muted': '#b6bed5',
     '--pf-label': '#c6cce0',
     '--pf-accent': '#7664ff',
     '--pf-accent-2': '#a18bff',

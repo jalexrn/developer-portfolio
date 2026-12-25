@@ -1,2 +1,2 @@
-export * from './HeroContent'
-export * from './HeroImage'
+export * from './hero-content'
+export * from './hero-image'

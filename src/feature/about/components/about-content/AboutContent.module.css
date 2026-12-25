@@ -1,0 +1,29 @@
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--mantine-color-violet-4);
+  font-size: 0.85rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.eyebrowLine {
+  width: 2rem;
+  height: 3px;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: var(--mantine-color-violet-4);
+}
+
+.title {
+  font-size: clamp(1.8rem, 3vw, 2.65rem);
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.paragraph {
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  line-height: 1.8;
+  color: var(--pf-muted);
+}

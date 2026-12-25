@@ -1,7 +1,12 @@
 import { Box, Center, Image, Paper, Text } from '@mantine/core'
+import type { Profile } from '@/types'
 import classes from './HeroImage.module.css'
 
-export const HeroImage = () => {
+type HeroImageProps = {
+  profile: Profile
+}
+
+export const HeroImage = ({ profile }: HeroImageProps) => {
   return (
     <Center pos="relative" mih={{ base: 315, xs: 350, sm: 390, md: 440 }}>
       <Box className={classes.orbit} w={{ base: 260, xs: 300, sm: 'min(390px, 90%)' }} />
@@ -13,8 +18,8 @@ export const HeroImage = () => {
         h={{ base: 275, xs: 310, sm: 365 }}
       >
         <Image
-          src=""
-          alt="Retrato de perfil profesional"
+          src={profile.portrait}
+          alt={profile.name}
           h="100%"
           w="100%"
           fit="cover"
@@ -32,14 +37,13 @@ export const HeroImage = () => {
         bottom={{ base: 20, xs: 35, sm: 66 }}
       >
         <Text fw={800} fz="1.18rem" lh={1.3}>
-          +3 años
+          {profile.yearsExperience}
         </Text>
-        <Text c="dimmed" fz="0.73rem">
-          Experiencia creando
-        </Text>
-        <Text c="dimmed" fz="0.73rem">
-          soluciones web
-        </Text>
+        {profile.experienceCaption.map((caption) => (
+          <Text c="dimmed" fz="0.73rem">
+            {caption}
+          </Text>
+        ))}
       </Paper>
 
       <Paper
@@ -55,10 +59,10 @@ export const HeroImage = () => {
           &lt;/&gt;
         </Text>
         <Text c="dimmed" fz="0.73rem">
-          Código limpio
+          {profile.codeQualityTitle}
         </Text>
         <Text c="dimmed" fz="0.73rem">
-          Diseño moderno
+          {profile.designTitle}
         </Text>
       </Paper>
     </Center>

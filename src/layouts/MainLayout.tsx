@@ -1,8 +1,8 @@
 import { AppShell } from '@mantine/core'
 import { useDisclosure, useScrollSpy } from '@mantine/hooks'
 import type { ReactNode } from 'react'
-import { HEADER_HEIGHT, SCROLL_SPY_OFFSET } from '../constants'
-import { useResponsive } from '../hooks'
+import { HEADER_HEIGHT, SCROLL_SPY_OFFSET } from '@/constants'
+import { useResponsive } from '@/hooks'
 import { Header, Navbar } from './components'
 import classes from './MainLayout.module.css'
 
