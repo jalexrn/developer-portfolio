@@ -110,32 +110,37 @@
       }
     ]
   },
-  "services": [
-    {
-      "id": "frontend",
-      "icon": "code",
-      "title": "Frontend Development",
-      "description": "Responsive interfaces, reusable components, and smooth web experiences with a focus on accessibility."
-    },
-    {
-      "id": "ui-ux",
-      "icon": "palette",
-      "title": "UI/UX Design",
-      "description": "Clear and consistent designs, strong visual hierarchy, and intuitive user flows."
-    },
-    {
-      "id": "backend",
-      "icon": "server",
-      "title": "Backend Development and APIs",
-      "description": "REST APIs, validation, authentication, and service integrations."
-    },
-    {
-      "id": "responsive",
-      "icon": "devices",
-      "title": "Responsive Design",
-      "description": "Experiences optimized for desktop, tablet, and mobile devices."
-    }
-  ],
+  "services": {
+    "eyebrow": "What I Do",
+    "title": "Services I Can Offer",
+    "description": "From the initial idea to deployment: thoughtful, practical solutions tailored to every need.",
+    "items": [
+      {
+        "id": "frontend",
+        "icon": "code",
+        "title": "Frontend Development",
+        "description": "Responsive interfaces, reusable components, and smooth web experiences with a focus on accessibility."
+      },
+      {
+        "id": "ui-ux",
+        "icon": "diamond",
+        "title": "UI/UX Design",
+        "description": "Clear, consistent designs, strong visual hierarchy, and intuitive user flows that help users achieve their goals."
+      },
+      {
+        "id": "backend",
+        "icon": "settings",
+        "title": "Backend & APIs",
+        "description": "REST APIs, validation, authentication, and service integrations for maintainable applications."
+      },
+      {
+        "id": "responsive",
+        "icon": "panels-top-left",
+        "title": "Responsive Design",
+        "description": "Experiences optimized for desktop, tablet, and mobile, with a consistent presentation across every screen."
+      }
+    ]
+  },
   "skills": [
     {
       "name": "HTML5",

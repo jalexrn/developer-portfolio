@@ -1,4 +1,4 @@
-import { About, Hero } from '@/feature'
+import { About, Hero, Services } from '@/feature'
 import { MainLayout } from '@/layouts'
 
 export const App = () => {
@@ -6,6 +6,7 @@ export const App = () => {
     <MainLayout>
       <Hero />
       <About />
+      <Services />
     </MainLayout>
   )
 }

@@ -5,11 +5,14 @@ import {
   Circle,
   CodeXml,
   Cpu,
+  Diamond,
   FolderOpen,
   House,
   Layers,
   Mail,
   MessageCircle,
+  PanelsTopLeft,
+  Settings,
   Sparkles,
   User,
 } from 'lucide-react'
@@ -42,6 +45,12 @@ export const AppIcon = ({ name, ...props }: AppIconProps) => {
       return <Cpu {...props} />
     case 'sparkles':
       return <Sparkles {...props} />
+    case 'diamond':
+      return <Diamond {...props} />
+    case 'settings':
+      return <Settings {...props} />
+    case 'panels-top-left':
+      return <PanelsTopLeft {...props} />
     default:
       return <Circle {...props} />
   }
