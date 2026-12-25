@@ -1,15 +1,21 @@
 {
   "profile": {
-    "name": "Your Name",
+    "name": "Alex",
     "role": "Full Stack Developer",
-    "headline": "I build digital experiences for the web.",
-    "description": "I build modern, fast, and responsive web applications. I combine intuitive design, clean code, and solutions that solve real-world problems.",
+    "greeting": "Hi, I'm",
+    "headline": ["I build digital", "experiences that matter."],
+    "description": "I build modern, scalable, and user-focused web applications, combining clean code, thoughtful design, and practical solutions to real-world problems.",
     "location": "Lima, Peru",
-    "email": "your.email@example.com",
-    "availability": "Available for new projects",
-    "yearsExperience": "3+",
+    "email": "sedanoaless@gmail.com",
+    "availability": "Open to new opportunities",
+    "yearsExperience": "3+ years",
     "portrait": "/images/profile.jpg",
-    "resumeUrl": "/files/resume.pdf"
+    "resumeUrl": "/files/resume.pdf",
+    "projectsButtonText": "View My Projects",
+    "contactButtonText": "Get in Touch",
+    "experienceCaption": ["Experience creating", "web solutions"],
+    "codeQualityTitle": "Clean Code",
+    "designTitle": "Modern Design"
   },
   "navigation": [
     {
@@ -90,7 +96,7 @@
       {
         "value": "12+",
         "label": "Personal and Academic Projects",
-        "icon": "projects"
+        "icon": "folder-open"
       },
       {
         "value": "8+",

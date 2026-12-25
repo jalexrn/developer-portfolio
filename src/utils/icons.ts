@@ -4,10 +4,13 @@ import {
   BriefcaseBusiness,
   Circle,
   CodeXml,
+  Cpu,
+  FolderOpen,
   House,
   Layers,
   Mail,
   MessageCircle,
+  Sparkles,
   User,
 } from 'lucide-react'
 
@@ -20,6 +23,9 @@ const ICONS: Record<string, LucideIcon> = {
   'message-circle': MessageCircle,
   'book-open-text': BookOpenText,
   mail: Mail,
+  'folder-open': FolderOpen,
+  tools: Cpu,
+  sparkles: Sparkles,
 }
 
 export const getIcon = (name?: string): LucideIcon => {

@@ -1,6 +1,6 @@
 import { Group, NavLink } from '@mantine/core'
-import { usePortfolio } from '../../../hooks'
-import { getIcon } from '../../../utils'
+import { usePortfolio } from '@/hooks'
+import { getIcon } from '@/utils'
 import classes from './Navbar.module.css'
 
 type NavbarProps = {

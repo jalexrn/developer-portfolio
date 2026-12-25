@@ -1,7 +1,8 @@
 export interface Profile {
   name: string
   role: string
-  headline: string
+  greeting: string
+  headline: string[]
   description: string
   location: string
   email: string
@@ -9,6 +10,11 @@ export interface Profile {
   yearsExperience: string
   portrait: string
   resumeUrl: string
+  projectsButtonText: string
+  contactButtonText: string
+  experienceCaption: string[]
+  codeQualityTitle: string
+  designTitle: string
 }
 
 export interface NavigationItem {

@@ -8,7 +8,7 @@ import {
   useMantineColorScheme,
 } from '@mantine/core'
 import { Menu, Moon, Sun, X } from 'lucide-react'
-import { useNavIndicator, usePortfolio } from '../../../hooks'
+import { useNavIndicator, usePortfolio } from '@/hooks'
 import classes from './Header.module.css'
 
 type HeaderProps = {
@@ -49,7 +49,7 @@ export const Header = ({ opened, toggle, activeId }: HeaderProps) => {
         </Group>
 
         <Group gap="sm" wrap="nowrap">
-          <Button component="a" href="#contacto" variant="gradient" visibleFrom="md" h={50}>
+          <Button component="a" href="#contacto" variant="gradient" visibleFrom="md" size="md">
             Hablemos ↗
           </Button>
 

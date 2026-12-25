@@ -59,6 +59,9 @@
 
 .social {
   background: transparent;
+  font-weight: 800;
+  height: 39px;
+  width: 39px;
   border-color: var(--pf-line);
   transition:
     background 0.2s,

@@ -1,5 +1,5 @@
-import portfolioData from '../data/portfolio.json'
-import type { Portfolio, Skill } from '../types'
+import portfolioData from '@/data/portfolio.json'
+import type { Portfolio, Skill } from '@/types'
 
 const portfolio: Portfolio = portfolioData
 

@@ -1,20 +1,20 @@
-import { Box, Container, SimpleGrid } from '@mantine/core'
+import { SimpleGrid } from '@mantine/core'
+import { Section } from '@/feature/components'
+import { usePortfolio } from '@/hooks'
 import { HeroContent, HeroImage } from './components'
-import classes from './Hero.module.css'
 
 export const Hero = () => {
+  const { profile, socialLinks } = usePortfolio()
   return (
-    <Box component="section" id="inicio" className={classes.hero} py={{ base: 56, sm: 78 }}>
-      <Container pos="relative">
-        <SimpleGrid
-          cols={{ base: 1, sm: 2 }}
-          spacing={{ base: 'md', md: 42 }}
-          style={{ alignItems: 'center' }}
-        >
-          <HeroContent />
-          <HeroImage />
-        </SimpleGrid>
-      </Container>
-    </Box>
+    <Section id="home">
+      <SimpleGrid
+        cols={{ base: 1, sm: 2 }}
+        spacing={{ base: 'md', md: 42 }}
+        style={{ alignItems: 'center' }}
+      >
+        <HeroContent profile={profile} socialLinks={socialLinks} />
+        <HeroImage profile={profile} />
+      </SimpleGrid>
+    </Section>
   )
 }
