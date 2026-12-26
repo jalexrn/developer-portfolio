@@ -74,6 +74,13 @@ export interface SkillsContent {
   items: Skill[]
 }
 
+interface ProjectsContent {
+  eyebrow: string
+  title: string
+  description: string
+  items: Project[]
+}
+
 export interface Project {
   id: string
   number: string
@@ -138,7 +145,7 @@ export interface Portfolio {
   about: About
   services: ServicesContent
   skills: SkillsContent
-  projects: Project[]
+  projects: ProjectsContent
   stats: Stat[]
   process: ProcessStep[]
   testimonials: Testimonial[]

@@ -11,8 +11,8 @@ const skillsByCategory = portfolio.skills.items.reduce<Record<string, Skill[]>>(
 const data = {
   ...portfolio,
   skillsByCategory,
-  featuredProjects: portfolio.projects.filter((project) => project.featured),
-  otherProjects: portfolio.projects.filter((project) => !project.featured),
+  featuredProjects: portfolio.projects.items.filter((project) => project.featured),
+  otherProjects: portfolio.projects.items.filter((project) => !project.featured),
 }
 
 export type PortfolioData = typeof data
