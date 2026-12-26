@@ -141,62 +141,78 @@
       }
     ]
   },
-  "skills": [
-    {
-      "name": "HTML5",
-      "category": "Frontend",
-      "level": 92,
-      "icon": "html5"
-    },
-    {
-      "name": "CSS3",
-      "category": "Frontend",
-      "level": 88,
-      "icon": "css3"
-    },
-    {
-      "name": "JavaScript",
-      "category": "Frontend",
-      "level": 82,
-      "icon": "javascript"
-    },
-    {
-      "name": "React",
-      "category": "Frontend",
-      "level": 82,
-      "icon": "react"
-    },
-    {
-      "name": "Next.js",
-      "category": "Frontend",
-      "level": 72,
-      "icon": "nextjs"
-    },
-    {
-      "name": "TypeScript",
-      "category": "Frontend",
-      "level": 72,
-      "icon": "typescript"
-    },
-    {
-      "name": "Node.js",
-      "category": "Backend",
-      "level": 76,
-      "icon": "nodejs"
-    },
-    {
-      "name": "SQL / MongoDB",
-      "category": "Databases",
-      "level": 72,
-      "icon": "database"
-    },
-    {
-      "name": "Git & GitHub",
-      "category": "Tools",
-      "level": 84,
-      "icon": "git"
-    }
-  ],
+  "skills": {
+    "eyebrow": "My Stack",
+    "title": "Tools and Technologies",
+    "description": "Here are some of the tools I use and continue to practice to build solid digital products.",
+    "buttonText": "Explore My Projects",
+    "buttonHref": "#projects",
+    "items": [
+      {
+        "id": "html",
+        "name": "HTML5",
+        "icon": "html5",
+        "description": "Semantic structure",
+        "level": 92
+      },
+      {
+        "id": "css",
+        "name": "CSS3",
+        "icon": "css3",
+        "description": "Styling and responsive design",
+        "level": 88
+      },
+      {
+        "id": "javascript",
+        "name": "JavaScript",
+        "icon": "javascript",
+        "description": "Application logic",
+        "level": 82
+      },
+      {
+        "id": "react",
+        "name": "React",
+        "icon": "react",
+        "description": "Component-based interfaces",
+        "level": 82
+      },
+      {
+        "id": "nextjs",
+        "name": "Next.js",
+        "icon": "nextjs",
+        "description": "React applications",
+        "level": 72
+      },
+      {
+        "id": "typescript",
+        "name": "TypeScript",
+        "icon": "typescript",
+        "description": "Type-safe code",
+        "level": 72
+      },
+      {
+        "id": "nodejs",
+        "name": "Node.js",
+        "icon": "nodejs",
+        "description": "Backend services",
+        "level": 76
+      },
+      {
+        "id": "databases",
+        "name": "SQL / MongoDB",
+        "icon": "database",
+        "description": "Data modeling and queries",
+        "level": 72
+      },
+      {
+        "id": "git",
+        "name": "Git & GitHub",
+        "icon": "git",
+        "description": "Version control",
+        "level": 84
+      }
+    ]
+  },
   "projects": [
     {
       "id": "taskflow-dashboard",

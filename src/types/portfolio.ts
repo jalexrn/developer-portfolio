@@ -58,10 +58,20 @@ export interface ServicesContent {
 }
 
 export interface Skill {
+  id: string
   name: string
-  category: string
-  level: number
   icon: string
+  description: string
+  level: number
+}
+
+export interface SkillsContent {
+  eyebrow: string
+  title: string
+  description: string
+  buttonText: string
+  buttonHref: string
+  items: Skill[]
 }
 
 export interface Project {
@@ -127,7 +137,7 @@ export interface Portfolio {
   socialLinks: SocialLink[]
   about: About
   services: ServicesContent
-  skills: Skill[]
+  skills: SkillsContent
   projects: Project[]
   stats: Stat[]
   process: ProcessStep[]

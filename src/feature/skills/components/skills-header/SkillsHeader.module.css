@@ -1,0 +1,28 @@
+.sectionIndicator {
+  background-color: var(--pf-accent-2);
+  width: 36px;
+  height: 3px;
+  border-radius: 4px;
+}
+
+.sectionEyebrow {
+  text-transform: uppercase;
+  font-weight: 800;
+  color: var(--pf-accent-2);
+  font-size: 11px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  background: var(--pf-text-gradient);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.description {
+  color: var(--pf-muted);
+}

@@ -9,7 +9,7 @@ export const Services = () => {
     <Section id="services">
       <Stack gap="md">
         <ServicesHeader service={services} />
-        <SimpleGrid cols={{ base: 1, sm: 2, xl: 4 }} spacing={{ base: 'sm', md: 'lg' }}>
+        <SimpleGrid cols={{ base: 1, xs: 2, sm: 3, xl: 4 }} spacing={{ base: 'sm', md: 'lg' }}>
           {services.items.map((item) => (
             <ServiceCard key={item.id} service={item} />
           ))}

@@ -1,57 +1,100 @@
-import type { LucideProps } from 'lucide-react'
+import type { IconBaseProps } from 'react-icons'
+import { AiOutlineMoon, AiOutlineSun } from 'react-icons/ai'
+import { FiArrowUpRight } from 'react-icons/fi'
+import { HiMenu } from 'react-icons/hi'
+import { IoMdClose } from 'react-icons/io'
 import {
-  BookOpenText,
-  BriefcaseBusiness,
-  Circle,
-  CodeXml,
-  Cpu,
-  Diamond,
-  FolderOpen,
-  House,
-  Layers,
-  Mail,
-  MessageCircle,
-  PanelsTopLeft,
-  Settings,
-  Sparkles,
-  User,
-} from 'lucide-react'
+  LuBookOpenText,
+  LuBriefcaseBusiness,
+  LuCircle,
+  LuCodeXml,
+  LuCpu,
+  LuDiamond,
+  LuFolderOpen,
+  LuHouse,
+  LuLayers,
+  LuMail,
+  LuMessageCircle,
+  LuPanelsTopLeft,
+  LuSettings,
+  LuSparkles,
+  LuUser,
+} from 'react-icons/lu'
+import {
+  SiCss,
+  SiGit,
+  SiHtml5,
+  SiJavascript,
+  SiMysql,
+  SiNextdotjs,
+  SiNodedotjs,
+  SiReact,
+  SiTypescript,
+} from 'react-icons/si'
 
-interface AppIconProps extends LucideProps {
+interface AppIconProps extends IconBaseProps {
   name?: string
 }
 
 export const AppIcon = ({ name, ...props }: AppIconProps) => {
   switch (name) {
     case 'home':
-      return <House {...props} />
+      return <LuHouse {...props} />
     case 'user':
-      return <User {...props} />
+      return <LuUser {...props} />
     case 'briefcase-business':
-      return <BriefcaseBusiness {...props} />
+      return <LuBriefcaseBusiness {...props} />
     case 'code':
-      return <CodeXml {...props} />
+      return <LuCodeXml {...props} />
     case 'layers':
-      return <Layers {...props} />
+      return <LuLayers {...props} />
     case 'message-circle':
-      return <MessageCircle {...props} />
+      return <LuMessageCircle {...props} />
     case 'book-open-text':
-      return <BookOpenText {...props} />
+      return <LuBookOpenText {...props} />
     case 'mail':
-      return <Mail {...props} />
+      return <LuMail {...props} />
     case 'folder-open':
-      return <FolderOpen {...props} />
+      return <LuFolderOpen {...props} />
     case 'tools':
-      return <Cpu {...props} />
+      return <LuCpu {...props} />
     case 'sparkles':
-      return <Sparkles {...props} />
+      return <LuSparkles {...props} />
     case 'diamond':
-      return <Diamond {...props} />
+      return <LuDiamond {...props} />
     case 'settings':
-      return <Settings {...props} />
+      return <LuSettings {...props} />
     case 'panels-top-left':
-      return <PanelsTopLeft {...props} />
+      return <LuPanelsTopLeft {...props} />
+    case 'fi-arrow-up-right':
+      return <FiArrowUpRight {...props} />
+    case 'menu':
+      return <HiMenu {...props} />
+    case 'x':
+      return <IoMdClose {...props} />
+    case 'moon':
+      return <AiOutlineMoon {...props} />
+    case 'sun':
+      return <AiOutlineSun {...props} />
+    case 'html5':
+      return <SiHtml5 color="#E34F26" {...props} />
+    case 'css3':
+      return <SiCss color="#663399" {...props} />
+    case 'javascript':
+      return <SiJavascript color="#F7DF1E" {...props} />
+    case 'react':
+      return <SiReact color="#61DAFB" {...props} />
+    case 'nextjs':
+      return <SiNextdotjs color="#000000" {...props} />
+    case 'typescript':
+      return <SiTypescript color="#3178C6" {...props} />
+    case 'nodejs':
+      return <SiNodedotjs color="#5FA04E" {...props} />
+    case 'database':
+      return <SiMysql color="#4479A1 " {...props} />
+    case 'git':
+      return <SiGit color="#F03C2E" {...props} />
     default:
-      return <Circle {...props} />
+      return <LuCircle {...props} />
   }
 }
