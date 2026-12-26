@@ -1,3 +1,7 @@
+## 1.6.0 (2026-12-26)
+
+* feat: add responsive skills section with technology icons (#18) ([2e053bf](https://github.com/jalexrn/developer-portfolio/commit/2e053bf)), closes [#18](https://github.com/jalexrn/developer-portfolio/issues/18)
+
 ## 1.5.0 (2026-12-25)
 
 * feat: implement services section (#17) ([91ce4de](https://github.com/jalexrn/developer-portfolio/commit/91ce4de)), closes [#17](https://github.com/jalexrn/developer-portfolio/issues/17)
