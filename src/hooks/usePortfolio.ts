@@ -3,8 +3,8 @@ import type { Portfolio, Skill } from '@/types'
 
 const portfolio: Portfolio = portfolioData
 
-const skillsByCategory = portfolio.skills.reduce<Record<string, Skill[]>>((groups, skill) => {
-  ;(groups[skill.category] ??= []).push(skill)
+const skillsByCategory = portfolio.skills.items.reduce<Record<string, Skill[]>>((groups, skill) => {
+  ;(groups[skill.name] ??= []).push(skill)
   return groups
 }, {})
 

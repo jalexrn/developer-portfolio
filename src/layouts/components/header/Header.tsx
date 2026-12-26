@@ -7,7 +7,7 @@ import {
   useComputedColorScheme,
   useMantineColorScheme,
 } from '@mantine/core'
-import { Menu, Moon, Sun, X } from 'lucide-react'
+import { AppIcon } from '@/components'
 import { useNavIndicator, usePortfolio } from '@/hooks'
 import classes from './Header.module.css'
 
@@ -59,7 +59,11 @@ export const Header = ({ opened, toggle, activeId }: HeaderProps) => {
             aria-label="Cambiar tema"
             onClick={() => setColorScheme(computed === 'dark' ? 'light' : 'dark')}
           >
-            {computed === 'dark' ? <Sun size={24} /> : <Moon size={24} />}
+            {computed === 'dark' ? (
+              <AppIcon size={24} name="sun" />
+            ) : (
+              <AppIcon size={24} name="moon" />
+            )}
           </ActionIcon>
 
           <ActionIcon
@@ -69,7 +73,7 @@ export const Header = ({ opened, toggle, activeId }: HeaderProps) => {
             variant="default"
             aria-label={opened ? 'Cerrar menú' : 'Abrir menú'}
           >
-            {opened ? <X size={24} /> : <Menu size={24} />}
+            {opened ? <AppIcon size={26} name="x" /> : <AppIcon size={26} name="menu" />}
           </ActionIcon>
         </Group>
       </Group>

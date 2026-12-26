@@ -12,7 +12,7 @@ export const ServiceCard = ({ service }: ServiceCardProps) => {
     <Paper p="md" radius="xl">
       <Stack gap="sm" h="100%">
         <Box className={classes.icon}>
-          <AppIcon name={service.icon} />
+          <AppIcon name={service.icon} size={24} />
         </Box>
         <Title className={classes.title}>{service.title}</Title>
         <Text className={classes.description}>{service.description}</Text>

@@ -1,5 +1,5 @@
 import { ActionIcon, Box, Button, Flex, Stack, Text, Title } from '@mantine/core'
-import { ArrowUpRight, Mail } from 'lucide-react'
+import { AppIcon } from '@/components'
 import type { Profile, SocialLink } from '@/types'
 import classes from './HeroContent.module.css'
 
@@ -42,7 +42,7 @@ export const HeroContent = ({ profile, socialLinks }: HeroContendProps) => {
           href="#projects"
           variant="gradient"
           size="md"
-          rightSection={<ArrowUpRight size={18} />}
+          rightSection={<AppIcon size={18} name="fi-arrow-up-right" />}
         >
           {profile.projectsButtonText}
         </Button>
@@ -51,7 +51,7 @@ export const HeroContent = ({ profile, socialLinks }: HeroContendProps) => {
           href="#contact"
           variant="default"
           size="md"
-          rightSection={<Mail size={18} />}
+          rightSection={<AppIcon size={18} name="mail" />}
         >
           {profile.contactButtonText}
         </Button>

@@ -10,6 +10,7 @@
 }
 
 .highlightLabel {
-  font-size: 0.95rem;
   color: var(--pf-muted);
+  font-size: 13px;
+  line-height: 1.5;
 }
