@@ -1,3 +1,7 @@
+## 1.7.0 (2026-12-26)
+
+* feat: add projects section (#19) ([6dbac93](https://github.com/jalexrn/developer-portfolio/commit/6dbac93)), closes [#19](https://github.com/jalexrn/developer-portfolio/issues/19)
+
 ## 1.6.0 (2026-12-26)
 
 * feat: add responsive skills section with technology icons (#18) ([2e053bf](https://github.com/jalexrn/developer-portfolio/commit/2e053bf)), closes [#18](https://github.com/jalexrn/developer-portfolio/issues/18)
