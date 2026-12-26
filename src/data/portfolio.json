@@ -213,86 +213,91 @@
       }
     ]
   },
-  "projects": [
-    {
-      "id": "taskflow-dashboard",
-      "number": "01",
-      "title": "TaskFlow Dashboard",
-      "category": "Web Dashboard",
-      "description": "A productivity dashboard featuring metrics, tasks, status tracking, and an overview of team performance.",
-      "image": "/images/projects/taskflow.jpg",
-      "alt": "Analytics dashboard with productivity metrics",
-      "technologies": ["React", "TypeScript", "CSS"],
-      "liveUrl": "",
-      "repositoryUrl": "",
-      "featured": true
-    },
-    {
-      "id": "shopease-store",
-      "number": "02",
-      "title": "ShopEase Store",
-      "category": "E-commerce",
-      "description": "An e-commerce experience featuring a product catalog, product details, a shopping cart, and a checkout flow.",
-      "image": "/images/projects/shopease.jpg",
-      "alt": "Online shopping experience",
-      "technologies": ["Next.js", "REST API", "Responsive Design"],
-      "liveUrl": "",
-      "repositoryUrl": "",
-      "featured": true
-    },
-    {
-      "id": "insight-analytics",
-      "number": "03",
-      "title": "Insight Analytics",
-      "category": "Data Analytics",
-      "description": "A data dashboard with key metrics, trend visualizations, and filters for exploring results.",
-      "image": "/images/projects/insight.jpg",
-      "alt": "Digital product analytics dashboard",
-      "technologies": ["JavaScript", "Charts", "SQL"],
-      "liveUrl": "",
-      "repositoryUrl": "",
-      "featured": true
-    },
-    {
-      "id": "devconnect",
-      "number": "04",
-      "title": "DevConnect",
-      "category": "Social Application",
-      "description": "A platform concept for creating profiles, sharing resources, and connecting professionals.",
-      "image": "/images/projects/devconnect.jpg",
-      "alt": "Professionals collaborating on a digital platform",
-      "technologies": ["React", "Node.js", "MongoDB"],
-      "liveUrl": "",
-      "repositoryUrl": "",
-      "featured": false
-    },
-    {
-      "id": "project-planner",
-      "number": "05",
-      "title": "Project Planner",
-      "category": "Task Management",
-      "description": "A project organizer with boards, priorities, deadlines, and activity tracking.",
-      "image": "/images/projects/planner.jpg",
-      "alt": "Team organizing a project",
-      "technologies": ["TypeScript", "REST API", "UI/UX"],
-      "liveUrl": "",
-      "repositoryUrl": "",
-      "featured": false
-    },
-    {
-      "id": "launch-studio",
-      "number": "06",
-      "title": "Launch Studio",
-      "category": "Landing Page",
-      "description": "A landing page featuring a value proposition, services, success stories, and calls to action.",
-      "image": "/images/projects/launch.jpg",
-      "alt": "Digital product and interface design",
-      "technologies": ["HTML", "CSS", "SEO"],
-      "liveUrl": "",
-      "repositoryUrl": "",
-      "featured": false
-    }
-  ],
+  "projects": {
+    "eyebrow": "Selected Work",
+    "title": "Some of my projects",
+    "description": "A selection of projects showcasing different interfaces and solutions.",
+    "items": [
+      {
+        "id": "taskflow-dashboard",
+        "number": "01",
+        "title": "TaskFlow Dashboard",
+        "category": "Web Dashboard",
+        "description": "A productivity dashboard featuring metrics, tasks, status tracking, and an overview of team performance.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
+        "alt": "Analytics dashboard with productivity metrics",
+        "technologies": ["React", "TypeScript", "CSS"],
+        "liveUrl": "",
+        "repositoryUrl": "",
+        "featured": true
+      },
+      {
+        "id": "shopease-store",
+        "number": "02",
+        "title": "ShopEase Store",
+        "category": "E-commerce",
+        "description": "An e-commerce experience featuring a product catalog, product details, a shopping cart, and a checkout flow.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
+        "alt": "Online shopping experience",
+        "technologies": ["Next.js", "REST API", "Responsive Design"],
+        "liveUrl": "",
+        "repositoryUrl": "",
+        "featured": true
+      },
+      {
+        "id": "insight-analytics",
+        "number": "03",
+        "title": "Insight Analytics",
+        "category": "Data Analytics",
+        "description": "A data dashboard with key metrics, trend visualizations, and filters for exploring results.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
+        "alt": "Digital product analytics dashboard",
+        "technologies": ["JavaScript", "Charts", "SQL"],
+        "liveUrl": "",
+        "repositoryUrl": "",
+        "featured": true
+      },
+      {
+        "id": "devconnect",
+        "number": "04",
+        "title": "DevConnect",
+        "category": "Social Application",
+        "description": "A platform concept for creating profiles, sharing resources, and connecting professionals.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
+        "alt": "Professionals collaborating on a digital platform",
+        "technologies": ["React", "Node.js", "MongoDB"],
+        "liveUrl": "",
+        "repositoryUrl": "",
+        "featured": false
+      },
+      {
+        "id": "project-planner",
+        "number": "05",
+        "title": "Project Planner",
+        "category": "Task Management",
+        "description": "A project organizer with boards, priorities, deadlines, and activity tracking.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
+        "alt": "Team organizing a project",
+        "technologies": ["TypeScript", "REST API", "UI/UX"],
+        "liveUrl": "",
+        "repositoryUrl": "",
+        "featured": false
+      },
+      {
+        "id": "launch-studio",
+        "number": "06",
+        "title": "Launch Studio",
+        "category": "Landing Page",
+        "description": "A landing page featuring a value proposition, services, success stories, and calls to action.",
+        "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
+        "alt": "Digital product and interface design",
+        "technologies": ["HTML", "CSS", "SEO"],
+        "liveUrl": "",
+        "repositoryUrl": "",
+        "featured": false
+      }
+    ]
+  },
   "stats": [
     {
       "value": "12+",

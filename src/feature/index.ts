@@ -1,4 +1,5 @@
 export * from './about'
 export * from './hero'
+export * from './projects'
 export * from './services'
 export * from './skills'
