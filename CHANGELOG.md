@@ -1,3 +1,7 @@
+## 1.9.0 (2026-12-27)
+
+* feat: add form validation and email submission (#21) ([ba08400](https://github.com/jalexrn/developer-portfolio/commit/ba08400)), closes [#21](https://github.com/jalexrn/developer-portfolio/issues/21)
+
 ## 1.8.0 (2026-12-27)
 
 * feat: implement contact section and form (#20) ([4ef6946](https://github.com/jalexrn/developer-portfolio/commit/4ef6946)), closes [#20](https://github.com/jalexrn/developer-portfolio/issues/20)
