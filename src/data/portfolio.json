@@ -1,68 +1,56 @@
 {
   "profile": {
     "name": "Alex",
-    "role": "Full Stack Developer",
-    "greeting": "Hi, I'm",
-    "headline": ["I build digital", "experiences that matter."],
-    "description": "I build modern, scalable, and user-focused web applications, combining clean code, thoughtful design, and practical solutions to real-world problems.",
-    "location": "Lima, Peru",
-    "email": "sedanoaless@gmail.com",
-    "availability": "Open to new opportunities",
-    "yearsExperience": "3+ years",
+    "role": "Desarrollador Full Stack",
+    "greeting": "Hola, soy",
+    "headline": ["Creo productos digitales", "que generan impacto."],
+    "description": "Desarrollo aplicaciones web modernas, escalables y centradas en el usuario, combinando código limpio, diseño cuidado y soluciones prácticas para problemas reales.",
+    "location": "Lima, Perú",
+    "email": "sedano.15aless@gmail.com",
+    "availability": "Disponible para nuevas oportunidades",
+    "yearsExperience": "Más de 3 años",
     "portrait": "/images/profile.jpg",
     "resumeUrl": "/files/resume.pdf",
-    "projectsButtonText": "View My Projects",
-    "contactButtonText": "Get in Touch",
-    "experienceCaption": ["Experience creating", "web solutions"],
-    "codeQualityTitle": "Clean Code",
-    "designTitle": "Modern Design"
+    "projectsButtonText": "Ver mis proyectos",
+    "contactButtonText": "Contáctame",
+    "experienceCaption": ["Experiencia creando", "soluciones web"],
+    "codeQualityTitle": "Código limpio",
+    "designTitle": "Diseño moderno"
   },
   "navigation": [
     {
       "id": "home",
-      "label": "Home",
+      "label": "Inicio",
       "href": "#home",
       "icon": "home"
     },
     {
       "id": "about",
-      "label": "About",
+      "label": "Sobre mí",
       "href": "#about",
       "icon": "user"
     },
     {
       "id": "services",
-      "label": "Services",
+      "label": "Servicios",
       "href": "#services",
       "icon": "briefcase-business"
     },
     {
       "id": "skills",
-      "label": "Skills",
+      "label": "Habilidades",
       "href": "#skills",
       "icon": "code"
     },
     {
       "id": "projects",
-      "label": "Projects",
+      "label": "Proyectos",
       "href": "#projects",
       "icon": "layers"
     },
     {
-      "id": "testimonials",
-      "label": "Testimonials",
-      "href": "#testimonials",
-      "icon": "message-circle"
-    },
-    {
-      "id": "blog",
-      "label": "Blog",
-      "href": "#blog",
-      "icon": "book-open-text"
-    },
-    {
       "id": "contact",
-      "label": "Contact",
+      "label": "Contacto",
       "href": "#contact",
       "icon": "mail"
     }
@@ -80,152 +68,152 @@
     }
   ],
   "about": {
-    "eyebrow": "Get to Know Me",
-    "title": "I'm passionate about turning ideas into digital products.",
+    "eyebrow": "Conóceme mejor",
+    "title": "Me apasiona transformar ideas en productos digitales.",
     "paragraphs": [
-      "I'm a web developer focused on building accessible, elegant, and user-friendly experiences.",
-      "I enjoy learning new technologies, solving complex problems, and paying attention to every detail, from the user interface to the server-side logic.",
-      "My goal is to create useful, maintainable software that is built to grow."
+      "Soy desarrollador web y me enfoco en crear experiencias accesibles, elegantes y fáciles de usar.",
+      "Disfruto aprender nuevas tecnologías, resolver problemas complejos y cuidar cada detalle, desde la interfaz de usuario hasta la lógica del servidor.",
+      "Mi objetivo es crear software útil, fácil de mantener y preparado para crecer."
     ],
     "highlights": [
       {
         "value": "3+",
-        "label": "Years Learning and Building",
+        "label": "Años aprendiendo y desarrollando",
         "icon": "code"
       },
       {
         "value": "12+",
-        "label": "Personal and Academic Projects",
+        "label": "Proyectos personales y académicos",
         "icon": "folder-open"
       },
       {
         "value": "8+",
-        "label": "Technologies Explored",
+        "label": "Tecnologías exploradas",
         "icon": "tools"
       },
       {
         "value": "100%",
-        "label": "Commitment to Every Delivery",
+        "label": "Compromiso con cada entrega",
         "icon": "sparkles"
       }
     ]
   },
   "services": {
-    "eyebrow": "What I Do",
-    "title": "Services I Can Offer",
-    "description": "From the initial idea to deployment: thoughtful, practical solutions tailored to every need.",
+    "eyebrow": "Lo que hago",
+    "title": "Servicios que puedo ofrecer",
+    "description": "Desde la idea inicial hasta la implementación: soluciones prácticas y bien pensadas, adaptadas a cada necesidad.",
     "items": [
       {
         "id": "frontend",
         "icon": "code",
-        "title": "Frontend Development",
-        "description": "Responsive interfaces, reusable components, and smooth web experiences with a focus on accessibility."
+        "title": "Desarrollo frontend",
+        "description": "Interfaces adaptables, componentes reutilizables y experiencias web fluidas, con especial atención a la accesibilidad."
       },
       {
         "id": "ui-ux",
         "icon": "diamond",
-        "title": "UI/UX Design",
-        "description": "Clear, consistent designs, strong visual hierarchy, and intuitive user flows that help users achieve their goals."
+        "title": "Diseño UI/UX",
+        "description": "Diseños claros y coherentes, jerarquía visual bien definida y flujos intuitivos que ayudan a los usuarios a alcanzar sus objetivos."
       },
       {
         "id": "backend",
         "icon": "settings",
-        "title": "Backend & APIs",
-        "description": "REST APIs, validation, authentication, and service integrations for maintainable applications."
+        "title": "Backend y API",
+        "description": "Desarrollo de API REST, validaciones, autenticación e integración de servicios para crear aplicaciones fáciles de mantener."
       },
       {
         "id": "responsive",
         "icon": "panels-top-left",
-        "title": "Responsive Design",
-        "description": "Experiences optimized for desktop, tablet, and mobile, with a consistent presentation across every screen."
+        "title": "Diseño adaptable",
+        "description": "Experiencias optimizadas para computadoras, tabletas y móviles, con una presentación coherente en cualquier pantalla."
       }
     ]
   },
   "skills": {
-    "eyebrow": "My Stack",
-    "title": "Tools and Technologies",
-    "description": "Here are some of the tools I use and continue to practice to build solid digital products.",
-    "buttonText": "Explore My Projects",
+    "eyebrow": "Mi stack tecnológico",
+    "title": "Herramientas y tecnologías",
+    "description": "Estas son algunas de las herramientas que utilizo y sigo practicando para desarrollar productos digitales sólidos.",
+    "buttonText": "Explorar mis proyectos",
     "buttonHref": "#projects",
     "items": [
       {
         "id": "html",
         "name": "HTML5",
         "icon": "html5",
-        "description": "Semantic structure",
+        "description": "Estructura semántica",
         "level": 92
       },
       {
         "id": "css",
         "name": "CSS3",
         "icon": "css3",
-        "description": "Styling and responsive design",
+        "description": "Estilos y diseño adaptable",
         "level": 88
       },
       {
         "id": "javascript",
         "name": "JavaScript",
         "icon": "javascript",
-        "description": "Application logic",
+        "description": "Lógica de aplicaciones",
         "level": 82
       },
       {
         "id": "react",
         "name": "React",
         "icon": "react",
-        "description": "Component-based interfaces",
+        "description": "Interfaces basadas en componentes",
         "level": 82
       },
       {
         "id": "nextjs",
         "name": "Next.js",
         "icon": "nextjs",
-        "description": "React applications",
+        "description": "Aplicaciones con React",
         "level": 72
       },
       {
         "id": "typescript",
         "name": "TypeScript",
         "icon": "typescript",
-        "description": "Type-safe code",
+        "description": "Código con tipado estático",
         "level": 72
       },
       {
         "id": "nodejs",
         "name": "Node.js",
         "icon": "nodejs",
-        "description": "Backend services",
+        "description": "Servicios backend",
         "level": 76
       },
       {
         "id": "databases",
         "name": "SQL / MongoDB",
         "icon": "database",
-        "description": "Data modeling and queries",
+        "description": "Modelado y consultas de datos",
         "level": 72
       },
       {
         "id": "git",
-        "name": "Git & GitHub",
+        "name": "Git y GitHub",
         "icon": "git",
-        "description": "Version control",
+        "description": "Control de versiones",
         "level": 84
       }
     ]
   },
   "projects": {
-    "eyebrow": "Selected Work",
-    "title": "Some of my projects",
-    "description": "A selection of projects showcasing different interfaces and solutions.",
+    "eyebrow": "Proyectos destacados",
+    "title": "Algunos de mis proyectos",
+    "description": "Una selección de proyectos que muestran diferentes interfaces y soluciones digitales.",
     "items": [
       {
         "id": "taskflow-dashboard",
         "number": "01",
-        "title": "TaskFlow Dashboard",
-        "category": "Web Dashboard",
-        "description": "A productivity dashboard featuring metrics, tasks, status tracking, and an overview of team performance.",
+        "title": "Panel TaskFlow",
+        "category": "Panel web",
+        "description": "Panel de productividad con métricas, tareas, seguimiento de estados y una visión general del rendimiento del equipo.",
         "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
-        "alt": "Analytics dashboard with productivity metrics",
+        "alt": "Panel de análisis con métricas de productividad",
         "technologies": ["React", "TypeScript", "CSS"],
         "liveUrl": "",
         "repositoryUrl": "",
@@ -234,12 +222,12 @@
       {
         "id": "shopease-store",
         "number": "02",
-        "title": "ShopEase Store",
-        "category": "E-commerce",
-        "description": "An e-commerce experience featuring a product catalog, product details, a shopping cart, and a checkout flow.",
+        "title": "Tienda ShopEase",
+        "category": "Comercio electrónico",
+        "description": "Tienda en línea con catálogo de productos, páginas de detalle, carrito de compras y proceso de pago.",
         "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
-        "alt": "Online shopping experience",
-        "technologies": ["Next.js", "REST API", "Responsive Design"],
+        "alt": "Experiencia de compra en una tienda en línea",
+        "technologies": ["Next.js", "REST API", "Diseño adaptable"],
         "liveUrl": "",
         "repositoryUrl": "",
         "featured": true
@@ -248,11 +236,11 @@
         "id": "insight-analytics",
         "number": "03",
         "title": "Insight Analytics",
-        "category": "Data Analytics",
-        "description": "A data dashboard with key metrics, trend visualizations, and filters for exploring results.",
+        "category": "Análisis de datos",
+        "description": "Panel de datos con métricas clave, visualizaciones de tendencias y filtros para explorar resultados.",
         "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
-        "alt": "Digital product analytics dashboard",
-        "technologies": ["JavaScript", "Charts", "SQL"],
+        "alt": "Panel de análisis de un producto digital",
+        "technologies": ["JavaScript", "Gráficos", "SQL"],
         "liveUrl": "",
         "repositoryUrl": "",
         "featured": true
@@ -261,10 +249,10 @@
         "id": "devconnect",
         "number": "04",
         "title": "DevConnect",
-        "category": "Social Application",
-        "description": "A platform concept for creating profiles, sharing resources, and connecting professionals.",
+        "category": "Aplicación social",
+        "description": "Concepto de plataforma para crear perfiles, compartir recursos y conectar profesionales.",
         "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
-        "alt": "Professionals collaborating on a digital platform",
+        "alt": "Profesionales colaborando en una plataforma digital",
         "technologies": ["React", "Node.js", "MongoDB"],
         "liveUrl": "",
         "repositoryUrl": "",
@@ -273,11 +261,11 @@
       {
         "id": "project-planner",
         "number": "05",
-        "title": "Project Planner",
-        "category": "Task Management",
-        "description": "A project organizer with boards, priorities, deadlines, and activity tracking.",
+        "title": "Organizador de proyectos",
+        "category": "Gestión de tareas",
+        "description": "Organizador de proyectos con tableros, prioridades, fechas límite y seguimiento de actividades.",
         "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
-        "alt": "Team organizing a project",
+        "alt": "Equipo organizando un proyecto",
         "technologies": ["TypeScript", "REST API", "UI/UX"],
         "liveUrl": "",
         "repositoryUrl": "",
@@ -287,10 +275,10 @@
         "id": "launch-studio",
         "number": "06",
         "title": "Launch Studio",
-        "category": "Landing Page",
-        "description": "A landing page featuring a value proposition, services, success stories, and calls to action.",
+        "category": "Página de aterrizaje",
+        "description": "Página de presentación con propuesta de valor, servicios, casos de éxito y llamadas a la acción.",
         "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80",
-        "alt": "Digital product and interface design",
+        "alt": "Diseño de productos e interfaces digitales",
         "technologies": ["HTML", "CSS", "SEO"],
         "liveUrl": "",
         "repositoryUrl": "",
@@ -301,63 +289,63 @@
   "stats": [
     {
       "value": "12+",
-      "label": "Projects Built"
+      "label": "Proyectos desarrollados"
     },
     {
       "value": "8+",
-      "label": "Technologies Explored"
+      "label": "Tecnologías exploradas"
     },
     {
       "value": "100%",
-      "label": "Commitment to Learning"
+      "label": "Compromiso con el aprendizaje"
     },
     {
       "value": "24/7",
-      "label": "Curiosity for Building"
+      "label": "Curiosidad por crear"
     }
   ],
   "process": [
     {
       "step": "01",
-      "title": "Discover",
-      "description": "Understand the problem, goals, audience, and priorities."
+      "title": "Descubrir",
+      "description": "Comprender el problema, los objetivos, el público y las prioridades."
     },
     {
       "step": "02",
-      "title": "Plan",
-      "description": "Define the scope, structure, user flows, and technical decisions."
+      "title": "Planificar",
+      "description": "Definir el alcance, la estructura, los flujos de usuario y las decisiones técnicas."
     },
     {
       "step": "03",
-      "title": "Build",
-      "description": "Develop in stages while reviewing design, performance, and accessibility."
+      "title": "Desarrollar",
+      "description": "Construir la solución por etapas, revisando el diseño, el rendimiento y la accesibilidad."
     },
     {
       "step": "04",
-      "title": "Improve",
-      "description": "Test, refine, and document the result to support future improvements."
+      "title": "Mejorar",
+      "description": "Probar, perfeccionar y documentar el resultado para facilitar futuras mejoras."
     }
   ],
   "testimonials": [
     {
       "id": "testimonial-1",
-      "quote": "They stood out for their attention to detail, organized code, and willingness to find practical solutions.",
+      "quote": "Destacó por su atención a los detalles, su código organizado y su disposición para encontrar soluciones prácticas.",
       "name": "Alex M.",
-      "role": "Project Collaborator",
+      "role": "Colaborador de proyectos",
       "avatar": "AM"
     },
     {
       "id": "testimonial-2",
-      "quote": "They turned requirements into an interface that was easy to understand, consistent, and enjoyable across different screen sizes.",
+      "quote": "Transformó los requisitos en una interfaz fácil de entender, coherente y agradable de utilizar en diferentes tamaños de pantalla.",
       "name": "Camila R.",
-      "role": "Product Designer",
+      "role": "Diseñadora de producto",
       "avatar": "CR"
     },
     {
       "id": "testimonial-3",
-      "quote": "They are curious and collaborative, with a strong interest in learning and improving every delivery.",
+      "quote": "Es una persona curiosa y colaborativa, con un gran interés por aprender y mejorar cada entrega.",
       "name": "Javier L.",
-      "role": "Teammate",
+      "role": "Compañero de equipo",
       "avatar": "JL"
     }
   ],
@@ -366,41 +354,41 @@
       "id": "reusable-components",
       "category": "Frontend",
       "readingTime": "6 min",
-      "title": "How to Organize Reusable Components",
-      "excerpt": "Ideas for building consistent interfaces without overcomplicating your project structure.",
+      "title": "Cómo organizar componentes reutilizables",
+      "excerpt": "Ideas para crear interfaces coherentes sin complicar demasiado la estructura del proyecto.",
       "image": "/images/blog/components.jpg",
       "url": ""
     },
     {
       "id": "maintainable-apis",
-      "category": "Development",
+      "category": "Desarrollo",
       "readingTime": "8 min",
-      "title": "Best Practices for Maintainable APIs",
-      "excerpt": "An introduction to validation, error handling, and endpoint organization.",
+      "title": "Buenas prácticas para crear API fáciles de mantener",
+      "excerpt": "Una introducción a la validación, el manejo de errores y la organización de endpoints.",
       "image": "/images/blog/apis.jpg",
       "url": ""
     },
     {
       "id": "personal-projects",
-      "category": "Learning",
+      "category": "Aprendizaje",
       "readingTime": "4 min",
-      "title": "What I Learned from Building Personal Projects",
-      "excerpt": "How working on complete projects helps connect concepts and identify knowledge gaps.",
+      "title": "Lo que aprendí desarrollando proyectos personales",
+      "excerpt": "Cómo trabajar en proyectos completos ayuda a conectar conceptos e identificar vacíos de conocimiento.",
       "image": "/images/blog/learning.jpg",
       "url": ""
     }
   ],
   "contact": {
-    "eyebrow": "Let’s talk.",
-    "title": "Have an idea in mind? Let's build it.",
-    "description": "Tell me what you want to create, improve, or explore. I'm open to discussing projects, collaborations, and new opportunities.",
-    "email": "your.email@example.com",
-    "location": "Lima, Peru",
-    "availability": "Open to opportunities",
+    "eyebrow": "Hablemos",
+    "title": "¿Tienes una idea en mente? Hagámosla realidad.",
+    "description": "Cuéntame qué quieres crear, mejorar o explorar. Estoy abierto a conversar sobre proyectos, colaboraciones y nuevas oportunidades.",
+    "email": "sedano.15aless@gmail.com",
+    "location": "Lima, Perú",
+    "availability": "Disponible para nuevas oportunidades",
     "formEndpoint": ""
   },
   "footer": {
-    "copyright": "© 2026 Your Name. All rights reserved.",
-    "note": "Made with care and coffee."
+    "copyright": "© 2026 Alex. Todos los derechos reservados.",
+    "note": "Hecho con dedicación y café."
   }
 }
