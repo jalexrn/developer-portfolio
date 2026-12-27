@@ -125,6 +125,7 @@ export interface BlogPost {
 }
 
 export interface Contact {
+  eyebrow: string
   title: string
   description: string
   email: string

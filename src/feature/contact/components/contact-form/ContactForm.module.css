@@ -1,0 +1,9 @@
+.input::placeholder {
+  font-size: 14px;
+}
+
+.formNote {
+  font-size: 12px;
+  color: var(--pf-muted);
+  font-weight: 500;
+}

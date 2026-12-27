@@ -1,6 +1,7 @@
 import type { IconBaseProps } from 'react-icons'
 import { AiOutlineMoon, AiOutlineSun } from 'react-icons/ai'
-import { FiArrowUpRight } from 'react-icons/fi'
+import { FaRegClock } from 'react-icons/fa6'
+import { FiArrowUpRight, FiMapPin } from 'react-icons/fi'
 import { HiMenu } from 'react-icons/hi'
 import { IoMdClose } from 'react-icons/io'
 import {
@@ -23,7 +24,9 @@ import {
 import {
   SiCss,
   SiGit,
+  SiGithub,
   SiHtml5,
+  SiInstagram,
   SiJavascript,
   SiMysql,
   SiNextdotjs,
@@ -76,6 +79,10 @@ export const AppIcon = ({ name, ...props }: AppIconProps) => {
       return <AiOutlineMoon {...props} />
     case 'sun':
       return <AiOutlineSun {...props} />
+    case 'location':
+      return <FiMapPin {...props} />
+    case 'clock':
+      return <FaRegClock />
     case 'html5':
       return <SiHtml5 color="#E34F26" {...props} />
     case 'css3':
@@ -94,6 +101,10 @@ export const AppIcon = ({ name, ...props }: AppIconProps) => {
       return <SiMysql color="#4479A1 " {...props} />
     case 'git':
       return <SiGit color="#F03C2E" {...props} />
+    case 'git-hub':
+      return <SiGithub color="#181717" {...props} />
+    case 'instagram':
+      return <SiInstagram color="#FF0069" {...props} />
     default:
       return <LuCircle {...props} />
   }
