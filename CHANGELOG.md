@@ -1,3 +1,7 @@
+## 1.8.0 (2026-12-27)
+
+* feat: implement contact section and form (#20) ([4ef6946](https://github.com/jalexrn/developer-portfolio/commit/4ef6946)), closes [#20](https://github.com/jalexrn/developer-portfolio/issues/20)
+
 ## 1.7.0 (2026-12-26)
 
 * feat: add projects section (#19) ([6dbac93](https://github.com/jalexrn/developer-portfolio/commit/6dbac93)), closes [#19](https://github.com/jalexrn/developer-portfolio/issues/19)
