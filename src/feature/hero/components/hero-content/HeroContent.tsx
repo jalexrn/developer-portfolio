@@ -26,7 +26,7 @@ export const HeroContent = ({ profile, socialLinks }: HeroContendProps) => {
           {profile.name}.
         </Text>
         {profile.headline.map((line) => (
-          <Text component="span" inherit className={classes.textTitle}>
+          <Text key={line} component="span" inherit className={classes.textTitle}>
             {line}
           </Text>
         ))}

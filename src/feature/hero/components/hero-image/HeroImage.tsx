@@ -40,7 +40,7 @@ export const HeroImage = ({ profile }: HeroImageProps) => {
           {profile.yearsExperience}
         </Text>
         {profile.experienceCaption.map((caption) => (
-          <Text c="dimmed" fz="0.73rem">
+          <Text key={caption} c="dimmed" fz="0.73rem">
             {caption}
           </Text>
         ))}
